@@ -64,4 +64,4 @@ El archivo de pesos entrenados (`.keras`, ~91 MB) no se versiona en este reposit
 
 ## Autor
 
-Roger "Leyton" Tarkibukonka — Ingeniería de Sistemas, UNAM (Ilo, Perú)
+Royer Leyton Tarqui Huanca — Ingeniería de Sistemas, UNAM (Ilo, Perú)
