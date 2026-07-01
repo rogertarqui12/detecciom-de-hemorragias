@@ -1,0 +1,21 @@
+# Modelos entrenados (pesados, no versionar en Git)
+*.keras
+*.h5
+*.pb
+*.onnx
+
+# Entornos y cachés
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Datos (si los agregas después, no subir datasets completos)
+*.npy
+!metrics/optimal_thresholds_v14.npy
+*.csv
+
+# Entornos virtuales
+venv/
+.venv/
+env/
